@@ -4,7 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Outwinder - Developer Page</title>
-  <meta name="description" content="Developer page for games and apps by Outwinder." />
+  <meta name="description" content="Outwinder makes small games: PS1-style horror, cozy idle and short stories." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://outwinder.com/" />
+  <meta property="og:title" content="Outwinder" />
+  <meta property="og:description" content="Small games: PS1-style horror, cozy idle and short stories." />
+  <meta property="og:image" content="https://outwinder.com/images/og_image.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:image" content="https://outwinder.com/images/outwinder_avatar.png" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -635,6 +644,7 @@
       display: block;
       object-fit: cover;
       flex-shrink: 0;
+      image-rendering: pixelated;
     }
 
     .xp-hero-name { font-size: 18px; font-weight: bold; color: #1e3a6a; text-shadow: 1px 1px 0 #ffffff, 0 0 8px rgba(49,106,197,0.18); }
@@ -778,6 +788,48 @@
       margin-right: 1px;
     }
 
+    /* itch.io cover cards */
+    .xp-cover-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 8px;
+    }
+
+    .xp-cover-card {
+      background: linear-gradient(to bottom, #fffdf0 0%, #eef6ff 100%);
+      border: 2px outset #b7cce4;
+      padding: 6px;
+      display: flex; flex-direction: column; gap: 6px;
+      color: inherit; text-decoration: none;
+      box-shadow: 1px 1px 0 #ffffff inset, 1px 1px 0 rgba(0,0,0,0.18);
+    }
+    .xp-cover-card:hover {
+      border-style: inset;
+      background: linear-gradient(to bottom, #eaf5ff 0%, #d5ebff 100%);
+    }
+    .xp-cover-card:hover .xp-game-title { text-decoration: underline; }
+
+    .xp-cover-img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 630 / 500;
+      object-fit: cover;
+      border: 1px solid #003c74;
+      background: #000000;
+    }
+
+    .xp-cover-card .xp-game-desc { min-height: 0; margin-bottom: 4px; }
+
+    .xp-free {
+      align-self: flex-start;
+      font-size: 10px; font-weight: bold;
+      color: #ffffff;
+      background: #2d852d;
+      border: 1px solid #1a6a1a;
+      padding: 1px 7px;
+      text-shadow: 1px 1px 0 rgba(0,0,0,0.35);
+    }
+
     /* Status bar */
     .xp-statusbar {
       background: #d0cdc0;
@@ -806,13 +858,13 @@
       <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-window"></span></div>
       <span class="xp-icon-label">My Portfolio</span>
     </a>
+    <a href="#itch" class="xp-icon">
+      <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-folder"></span></div>
+      <span class="xp-icon-label">itch.io Games</span>
+    </a>
     <a href="#steam" class="xp-icon">
       <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-game"></span></div>
       <span class="xp-icon-label">Steam Games</span>
-    </a>
-    <a href="#mobile" class="xp-icon">
-      <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-phone"></span></div>
-      <span class="xp-icon-label">Play Store</span>
     </a>
     <a href="#social" class="xp-icon">
       <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-media"></span></div>
@@ -859,44 +911,56 @@
         <div class="xp-sidebar-group">
           <div class="xp-sidebar-title">Navigation</div>
           <a href="#hero"    class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-window"></span> Home</a>
+          <a href="#itch"    class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-folder"></span> itch.io Games</a>
           <a href="#steam"   class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-game"></span> Steam Games</a>
-          <a href="#mobile"  class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-phone"></span> Mobile Games</a>
           <a href="#social" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-media"></span> Social Media</a>
           <a href="#contact" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-mail"></span> Contact</a>
         </div>
         <div class="xp-sidebar-group">
           <div class="xp-sidebar-title">Quick Links</div>
           <a href="https://store.steampowered.com/developer/outwinder" target="_blank" rel="noopener" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-folder"></span> Steam Page</a>
-          <a href="https://play.google.com/store/apps/dev?id=8356765742853202213" target="_blank" rel="noopener" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-globe"></span> Google Play</a>
+          <a href="https://outwinder.itch.io/" target="_blank" rel="noopener" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-globe"></span> itch.io Page</a>
         </div>
       </nav>
 
       <main class="xp-main">
 
         <section id="hero" class="xp-hero">
-          <img src="logo.jpeg" alt="Outwinder logo" class="xp-avatar" />
+          <img src="images/outwinder_avatar.png" alt="Outwinder wind-up key logo" class="xp-avatar" />
           <div>
             <div class="xp-hero-name">Outwinder</div>
-            <div class="xp-hero-sub">Indie Game Developer; Steam &amp; Mobile Games</div>
+            <div class="xp-hero-sub">Small games: PS1-style horror, cozy idle and short stories.</div>
+          </div>
+        </section>
+
+        <section id="itch">
+          <div class="xp-section-title"><span class="xp-nav-icon xp-nav-icon-folder"></span> itch.io Games</div>
+          <div class="xp-cover-grid">
+            <a href="https://outwinder.itch.io/snow-covers-everything" target="_blank" rel="noopener" class="xp-cover-card" data-game>
+              <img src="images/snow_covers_everything.jpg" alt="Snow Covers Everything" class="xp-cover-img" loading="lazy" />
+              <div class="xp-game-title">Snow Covers Everything</div>
+              <div class="xp-game-desc">What you don&rsquo;t look at comes closer.</div>
+              <span class="xp-free">Free on itch.io</span>
+            </a>
+            <a href="https://outwinder.itch.io/last-shutter" target="_blank" rel="noopener" class="xp-cover-card" data-game>
+              <img src="images/last_shutter.jpg" alt="Last Shutter" class="xp-cover-img" loading="lazy" />
+              <div class="xp-game-title">Last Shutter</div>
+              <div class="xp-game-desc">A warehouse closing shift. A locked exit.</div>
+              <span class="xp-free">Free on itch.io</span>
+            </a>
+            <a href="https://outwinder.itch.io/same-vein" target="_blank" rel="noopener" class="xp-cover-card" data-game>
+              <img src="images/same_vein.jpg" alt="Same Vein" class="xp-cover-img" loading="lazy" />
+              <div class="xp-game-title">Same Vein</div>
+              <div class="xp-game-desc">A second chance. Another delivery. A caretaker job you cannot leave.</div>
+              <span class="xp-free">Free on itch.io</span>
+            </a>
           </div>
         </section>
 
         <section id="steam">
           <div class="xp-section-title"><span class="xp-nav-icon xp-nav-icon-game"></span> Steam Games</div>
           <div class="xp-games-grid">
-            <div class="xp-game-card">
-              <a href="https://store.steampowered.com/app/4383440/Not_Yet/" target="_blank" rel="noopener" class="xp-game-thumb"><img src="images/not_yet.jpg" alt="Not Yet" /></a>
-              <div class="xp-game-info">
-                <a href="https://store.steampowered.com/app/4383440/Not_Yet/" target="_blank" rel="noopener" class="xp-game-copy">
-                  <div class="xp-game-title">Not Yet</div>
-                  <div class="xp-game-desc">A first-person psychological horror experience.</div>
-                </a>
-                <div class="xp-game-links">
-                  <a href="https://store.steampowered.com/app/4383440/Not_Yet/" target="_blank" rel="noopener" class="xp-badge xp-badge-steam">Steam</a>
-                </div>
-              </div>
-            </div>
-            <div class="xp-game-card">
+            <div class="xp-game-card" data-game>
               <a href="https://store.steampowered.com/app/4668620/Still_Open_Taskbar_Cafe_Idle/" target="_blank" rel="noopener" class="xp-game-thumb"><img src="images/still_open.jpg" alt="Still Open: Taskbar Cafe Idle" /></a>
               <div class="xp-game-info">
                 <a href="https://store.steampowered.com/app/4668620/Still_Open_Taskbar_Cafe_Idle/" target="_blank" rel="noopener" class="xp-game-copy">
@@ -905,48 +969,6 @@
                 </a>
                 <div class="xp-game-links">
                   <a href="https://store.steampowered.com/app/4668620/Still_Open_Taskbar_Cafe_Idle/" target="_blank" rel="noopener" class="xp-badge xp-badge-steam">Steam</a>
-                </div>
-              </div>
-            </div>
-            <div class="xp-game-card">
-              <a href="https://store.steampowered.com/app/5026510/October" target="_blank" rel="noopener" class="xp-game-thumb"><img src="images/october.png" alt="October" /></a>
-              <div class="xp-game-info">
-                <a href="https://store.steampowered.com/app/5026510/October" target="_blank" rel="noopener" class="xp-game-copy">
-                  <div class="xp-game-title">October</div>
-                  <div class="xp-game-desc">A minimalist point-and-click story game about thirty-one days at a window, inventing lives for the strangers passing below.</div>
-                </a>
-                <div class="xp-game-links">
-                  <a href="https://store.steampowered.com/app/5026510/October" target="_blank" rel="noopener" class="xp-badge xp-badge-steam">Steam</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="mobile">
-          <div class="xp-section-title"><span class="xp-nav-icon xp-nav-icon-phone"></span> Mobile Games</div>
-          <div class="xp-games-grid">
-            <div class="xp-game-card">
-              <a href="https://play.google.com/store/apps/details?id=com.enesduruk.brickmultiplier" target="_blank" rel="noopener" class="xp-game-thumb"><img src="images/brick_multiplier.png" alt="Brick Multiplier" /></a>
-              <div class="xp-game-info">
-                <a href="https://play.google.com/store/apps/details?id=com.enesduruk.brickmultiplier" target="_blank" rel="noopener" class="xp-game-copy">
-                  <div class="xp-game-title">Brick Multiplier</div>
-                  <div class="xp-game-desc">A casual arcade puzzle game about breaking bricks with precise shots.</div>
-                </a>
-                <div class="xp-game-links">
-                  <a href="https://play.google.com/store/apps/details?id=com.enesduruk.brickmultiplier" target="_blank" rel="noopener" class="xp-badge xp-badge-play">Play Store</a>
-                </div>
-              </div>
-            </div>
-            <div class="xp-game-card">
-              <a href="https://play.google.com/store/apps/details?id=com.fivlo.stackline" target="_blank" rel="noopener" class="xp-game-thumb"><img src="images/stackline.png" alt="Stackline" /></a>
-              <div class="xp-game-info">
-                <a href="https://play.google.com/store/apps/details?id=com.fivlo.stackline" target="_blank" rel="noopener" class="xp-game-copy">
-                  <div class="xp-game-title">Stackline</div>
-                  <div class="xp-game-desc">A timing-based block stacking game for Android.</div>
-                </a>
-                <div class="xp-game-links">
-                  <a href="https://play.google.com/store/apps/details?id=com.fivlo.stackline" target="_blank" rel="noopener" class="xp-badge xp-badge-play">Play Store</a>
                 </div>
               </div>
             </div>
@@ -961,6 +983,7 @@
               <div class="xp-game-title">Outwinder</div>
               <div class="xp-game-desc">Game dev videos, devlogs, and short updates.</div>
               <div class="xp-game-links">
+                <a href="https://outwinder.itch.io/" target="_blank" rel="noopener" class="xp-badge">itch.io</a>
                 <a href="https://www.youtube.com/@outwinder" target="_blank" rel="noopener" class="xp-badge xp-badge-yt">YouTube</a>
                 <a href="https://www.instagram.com/outwinderdev" target="_blank" rel="noopener" class="xp-badge xp-badge-yt">Instagram</a>
                 <a href="https://www.tiktok.com/@outwinder" target="_blank" rel="noopener" class="xp-badge xp-badge-yt">TikTok</a>
@@ -983,7 +1006,7 @@
     <div class="xp-statusbar">
       <span>outwinder.com</span>
       <span>|</span>
-      <span>5 games listed</span>
+      <span id="game-count">4 games listed</span>
     </div>
 
   </div>
@@ -1040,6 +1063,9 @@
     document.getElementById("go-button").addEventListener("click", function () {
       window.location.reload();
     });
+
+    var games = document.querySelectorAll("[data-game]").length;
+    document.getElementById("game-count").textContent = games + (games === 1 ? " game listed" : " games listed");
 
     function updateClock() {
       var now = new Date();
