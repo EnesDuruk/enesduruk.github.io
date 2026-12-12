@@ -830,6 +830,8 @@
       text-shadow: 1px 1px 0 rgba(0,0,0,0.35);
     }
 
+    .xp-free.xp-steam-tag { background: #1b4f7a; border-color: #0e2f4d; }
+
     /* Status bar */
     .xp-statusbar {
       background: #d0cdc0;
@@ -858,13 +860,13 @@
       <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-window"></span></div>
       <span class="xp-icon-label">My Portfolio</span>
     </a>
-    <a href="#itch" class="xp-icon">
-      <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-folder"></span></div>
-      <span class="xp-icon-label">itch.io Games</span>
-    </a>
     <a href="#steam" class="xp-icon">
       <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-game"></span></div>
       <span class="xp-icon-label">Steam Games</span>
+    </a>
+    <a href="#itch" class="xp-icon">
+      <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-folder"></span></div>
+      <span class="xp-icon-label">itch.io Games</span>
     </a>
     <a href="#social" class="xp-icon">
       <div class="xp-icon-img"><span class="xp-nav-icon xp-nav-icon-media"></span></div>
@@ -911,14 +913,14 @@
         <div class="xp-sidebar-group">
           <div class="xp-sidebar-title">Navigation</div>
           <a href="#hero"    class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-window"></span> Home</a>
-          <a href="#itch"    class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-folder"></span> itch.io Games</a>
           <a href="#steam"   class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-game"></span> Steam Games</a>
+          <a href="#itch"    class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-folder"></span> itch.io Games</a>
           <a href="#social" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-media"></span> Social Media</a>
           <a href="#contact" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-mail"></span> Contact</a>
         </div>
         <div class="xp-sidebar-group">
           <div class="xp-sidebar-title">Quick Links</div>
-          <a href="https://store.steampowered.com/developer/outwinder" target="_blank" rel="noopener" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-folder"></span> Steam Page</a>
+          <a href="https://store.steampowered.com/developer/outwinder?utm_source=outwinder_site&utm_medium=web&utm_campaign=developer_page" target="_blank" rel="noopener" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-folder"></span> Steam Page</a>
           <a href="https://outwinder.itch.io/" target="_blank" rel="noopener" class="xp-sidebar-link"><span class="xp-nav-icon xp-nav-icon-globe"></span> itch.io Page</a>
         </div>
       </nav>
@@ -930,6 +932,30 @@
           <div>
             <div class="xp-hero-name">Outwinder</div>
             <div class="xp-hero-sub">Small games: PS1-style horror, cozy idle and short stories.</div>
+          </div>
+        </section>
+
+        <section id="steam">
+          <div class="xp-section-title"><span class="xp-nav-icon xp-nav-icon-game"></span> Steam Games</div>
+          <div class="xp-cover-grid">
+            <a href="https://store.steampowered.com/app/5852330/Keep_Smiling/?utm_source=outwinder_site&utm_medium=web&utm_campaign=keep_smiling" target="_blank" rel="noopener" class="xp-cover-card" data-game>
+              <img src="images/keep_smiling.jpg" alt="Keep Smiling" class="xp-cover-img" loading="lazy" />
+              <div class="xp-game-title">Keep Smiling</div>
+              <div class="xp-game-desc">A horror party game for 2 to 8 players. The cameras keep rolling.</div>
+              <span class="xp-free xp-steam-tag">Wishlist on Steam</span>
+            </a>
+            <a href="https://store.steampowered.com/app/4383440/Not_Yet/?utm_source=outwinder_site&utm_medium=web&utm_campaign=not_yet" target="_blank" rel="noopener" class="xp-cover-card" data-game>
+              <img src="images/not_yet.jpg" alt="Not Yet" class="xp-cover-img" loading="lazy" />
+              <div class="xp-game-title">Not Yet</div>
+              <div class="xp-game-desc">Three short PS1 horror games in one free collection.</div>
+              <span class="xp-free xp-steam-tag">Available on Steam</span>
+            </a>
+            <a href="https://store.steampowered.com/app/4668620/Still_Open_Taskbar_Cafe_Idle/?utm_source=outwinder_site&utm_medium=web&utm_campaign=still_open_taskbar_cafe_idle" target="_blank" rel="noopener" class="xp-cover-card" data-game>
+              <img src="images/still_open_cover.jpg" alt="Still Open: Taskbar Cafe Idle" class="xp-cover-img" loading="lazy" />
+              <div class="xp-game-title">Still Open: Taskbar Cafe Idle</div>
+              <div class="xp-game-desc">A peaceful taskbar idle game about running a cozy cafe.</div>
+              <span class="xp-free xp-steam-tag">Available on Steam</span>
+            </a>
           </div>
         </section>
 
@@ -957,23 +983,6 @@
           </div>
         </section>
 
-        <section id="steam">
-          <div class="xp-section-title"><span class="xp-nav-icon xp-nav-icon-game"></span> Steam Games</div>
-          <div class="xp-games-grid">
-            <div class="xp-game-card" data-game>
-              <a href="https://store.steampowered.com/app/4668620/Still_Open_Taskbar_Cafe_Idle/" target="_blank" rel="noopener" class="xp-game-thumb"><img src="images/still_open.jpg" alt="Still Open: Taskbar Cafe Idle" /></a>
-              <div class="xp-game-info">
-                <a href="https://store.steampowered.com/app/4668620/Still_Open_Taskbar_Cafe_Idle/" target="_blank" rel="noopener" class="xp-game-copy">
-                  <div class="xp-game-title">Still Open: Taskbar Cafe Idle</div>
-                  <div class="xp-game-desc">A peaceful taskbar idle game about running a cozy cafe.</div>
-                </a>
-                <div class="xp-game-links">
-                  <a href="https://store.steampowered.com/app/4668620/Still_Open_Taskbar_Cafe_Idle/" target="_blank" rel="noopener" class="xp-badge xp-badge-steam">Steam</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
 
         <section id="social">
           <div class="xp-section-title"><span class="xp-nav-icon xp-nav-icon-media"></span> Social Media</div>
